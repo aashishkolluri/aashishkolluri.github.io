@@ -1,0 +1,4 @@
+<nav class="publication-views" aria-label="Publication grouping">
+  <a class="nav-link{% if page.publications_view == 'year' %} active{% endif %}" href="{{ '/publications/' | relative_url }}"{% if page.publications_view == 'year' %} aria-current="page"{% endif %}>By year</a>
+  <a class="nav-link{% if page.publications_view == 'topic' %} active{% endif %}" href="{{ '/publications/by-topic/' | relative_url }}"{% if page.publications_view == 'topic' %} aria-current="page"{% endif %}>By topic</a>
+</nav>

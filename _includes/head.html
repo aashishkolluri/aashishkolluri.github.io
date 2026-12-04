@@ -30,6 +30,9 @@
 <!-- Styles -->
 <link rel="shortcut icon" href="{{ '/assets/img/favicon.ico' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+{% if page.publications_view %}
+<link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}">
+{% endif %}
 
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | relative_url }}">
 
