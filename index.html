@@ -150,7 +150,7 @@
     <h1 class="post-title">
      <span class="font-weight-bold">Aashish</span>   Kolluri
     </h1>
-     <p class="desc">AI Security | Distributed Machine Learning | Trustworthy Machine Learning</p>
+     <p class="desc">Machine Learning Security | Systems Security</p>
   </header>
 
   <article>
@@ -166,26 +166,38 @@
     <div class="clearfix">
       <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com){:target="\_blank"}. You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder. -->
 
-<h5 id="bio"><strong>Bio</strong></h5>
-<p>👋 Hi! I’m an AI security researcher at Microsoft Research, working in the Confidential Computing group in Cambridge, U.K. My current focus is on designing agents and agentic frameworks with strong, robust, and interpretable security guarantees.</p>
+<h5 id="bio">Bio</h5>
 
-<p>Previously, I completed my Ph.D. under the guidance of <a href="https://www.comp.nus.edu.sg/~prateeks/" target="\_blank" rel="external nofollow noopener">Prateek Saxena</a> at the National University of Singapore (NUS), where I built efficient and secure systems for distributed machine learning, with a particular emphasis on distributed graph learning.</p>
+<p>Hi! I am a <a href="https://www.microsoft.com/en-us/research/people/aakolluri/" rel="external nofollow noopener" target="_blank">Senior Researcher at Microsoft Research Cambridge</a>. I study how systems security principles can help us build AI systems with rigorous guarantees. I am particularly interested in which costs of security are fundamental and which arise from the way we design computation. My research combines program analysis, probabilistic reasoning, algorithm design and systems building.</p>
 
-<h5 id="research-interests"><strong>Research Interests</strong></h5>
-<p>My work spans multiple research areas with both theoretical and systems contributions. Please drop me a message if you are interested in any of them!</p>
+<p>I currently investigate these questions in autonomous AI systems, where learned models increasingly decide what computations to perform. I completed my Ph.D. at NUS with <a href="https://www.comp.nus.edu.sg/~prateeks/" rel="external nofollow noopener" target="_blank">Prateek Saxena</a> and my B.Tech. at IIT Kanpur.</p>
 
-<p>🧠 <strong>AI Agent Security:</strong>
-I have been developing <em>formal</em> security foundations for autonomous AI agents. Our recent work introduces <strong>FIDES</strong>, a planner that tags every piece of data an agent ingests with confidentiality-and-integrity labels and then <em>deterministically</em> enforces information-flow policies before any tool call is executed. A formal model and task taxonomy show exactly which In benchmarks, FIDES blocks all prompt-injection attacks and completes up to 16% more tasks than a baseline planner when paired with OpenAI’s o-series model—offering auditable, proof-carrying security for multi-tool agent stacks. (<a href="https://www.arxiv.org/pdf/2505.23643" target="\_blank" rel="external nofollow noopener">FIDES on arxiv</a>)</p>
+<!-- [CV](/assets/pdf/CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=uNJfG-IAAAAJ&hl=en) · [GitHub](https://github.com/aashishkolluri) -->
 
-<p>🛡️ <strong>Defending Poisoning Attacks:</strong>
-<strong>HiDRA</strong> attack (<a href="https://arxiv.org/abs/2312.14461" rel="external nofollow noopener" target="_blank">S&amp;P’24</a>)  and <strong>RandEigen</strong> defense (CCS’25, TBA) address the fundamental compuational limitations of desigining theoretically sound defenses for poisoning attacks.</p>
+<h5 id="research">Research</h5>
 
-<p>HiDRA revealed a computational hardness barrier for any deterministic robust aggregator, like the classical iterative filtering, with dimension-independent guarantees. The attack breaks state-of-the-art defenses against targeted poisoning and backdoor attacks. RandEigen is a randomized aggregator that overcomes the computational vulnerabitlity of deterministic aggregators while matching their theoretical guarantees. RandEigen runs up to 300× faster than state-of-the-art theoretically sound defenses while preventing all existing poisoning and backdoor attacks in both centralized and federated settings—making bias-bounded defenses finally practical.</p>
+<p><strong>Security architectures for autonomous AI systems.</strong> How can we secure computations that learned models construct autonomously? In <a href="https://arxiv.org/abs/2505.23643" rel="external nofollow noopener" target="_blank">FIDES</a> (NeurIPS 2026), we develop an information-flow control architecture that enforces security policies independently of the model’s behavior. <a href="https://arxiv.org/abs/2610.24277" rel="external nofollow noopener" target="_blank">SPIDES</a> and <a href="https://arxiv.org/abs/2611.41839" rel="external nofollow noopener" target="_blank">Flowsh</a> extend this line of research to browser interactions and shell execution.</p>
 
-<p>🌐 <strong>Distributed Machine Learning:</strong>
-My Ph.D. research laid the groundwork for designing efficient and privacy-preserving distributed graph learning. I built a system <strong>Retexo</strong> (<a href="https://github.com/aashishkolluri/retexo-distributed" rel="external nofollow noopener" target="_blank">github</a>), which optimizes GNN training efficiency across data centers and edge devices. <strong>LPGNet</strong> (<a href="https://arxiv.org/abs/2205.03105" rel="external nofollow noopener" target="_blank">CCS’22</a>) and <strong>PrivaCT</strong> (<a href="https://arxiv.org/abs/2105.09057" rel="external nofollow noopener" target="_blank">CCS’21</a>) are differentially private GNN and hierarchical clustering algorithms that protects graph data against leakage. These contributions have advanced the state of the art in scalable, privacy-aware learning over distributed graphs.</p>
+<p><strong>Making security and distributed learning practical.</strong> I study how redesigning computation can preserve useful capabilities under security and resource constraints. <a href="https://openreview.net/forum?id=g0aVCDY3gS" rel="external nofollow noopener" target="_blank">PRUDENTIA</a> (ICLR 2026) improves agent autonomy without relaxing security policies. <a href="https://dl.acm.org/doi/abs/10.1145/3548606.3560705" rel="external nofollow noopener" target="_blank">LPGNet</a> (CCS 2022), <a href="https://doi.org/10.1145/3460120.3484822" rel="external nofollow noopener" target="_blank">PrivaCT</a> (CCS 2021) and our <a href="https://aashishkolluri.github.io/assets/pdf/papers/Per_user_topK.pdf">per-user histograms</a> work develop mechanisms for useful learning and analytics with differential privacy. <a href="https://arxiv.org/abs/2411.11434" rel="external nofollow noopener" target="_blank">CLUE-Mark</a> offers cryptographic guarantees for diffusion-model watermarking without modifying model parameters. <a href="https://arxiv.org/abs/2302.13053" rel="external nofollow noopener" target="_blank">RETEXO</a> and my <a href="https://github.com/adap/flower/pull/2428" rel="external nofollow noopener" target="_blank">Flower</a> contributions address the complementary challenge of efficient distributed learning.</p>
 
-<p>🌐 <strong>Broader Interests:</strong> I actively engage in solving algorithmic problems and enjoy building systems. My contributions extend to diverse areas such as program synthesis, translation, debugging, and the security of decentralized applications, with publications in top-tier venues.</p>
+<p><strong>Understanding computational limits of security.</strong> When do practical realizations of security mechanisms fail to deliver their theoretical guarantees? <a href="https://arxiv.org/abs/2312.14461" rel="external nofollow noopener" target="_blank">HiDRA</a> (IEEE S&amp;P 2024) exposes a computational barrier in deterministic Byzantine-robust aggregation. <a href="https://arxiv.org/abs/2506.23183" rel="external nofollow noopener" target="_blank">RandEigen</a> (CCS 2025) uses randomization to overcome this barrier while retaining rigorous bias guarantees.</p>
+
+<p>My broader work includes smart-contract security (<a href="https://arxiv.org/abs/1802.06038" rel="external nofollow noopener" target="_blank">MAIAN</a>, <a href="https://arxiv.org/abs/1810.11605" rel="external nofollow noopener" target="_blank">EthRacer</a>), <a href="https://www.comp.nus.edu.sg/~prateeks/papers/Invited-consensus.pdf" rel="external nofollow noopener" target="_blank">blockchain consensus</a>, vulnerability localization (<a href="https://www.comp.nus.edu.sg/~prateeks/papers/VulnLoc.pdf" rel="external nofollow noopener" target="_blank">VulnLoc</a>, AsiaCCS 2021 Best Paper), program synthesis (<a href="https://arxiv.org/abs/2106.11610" rel="external nofollow noopener" target="_blank">SynGuar</a>) and program translation (<a href="https://arxiv.org/abs/2301.11220" rel="external nofollow noopener" target="_blank">DuoGlot</a>).</p>
+
+<!-- [More about my research](/research/) ·  -->
+<p><a href="/publications/">All publications</a></p>
+
+<h5 id="research-impact">Research impact</h5>
+
+<p>At Microsoft Research, I work with product teams to translate our research into practical security mechanisms for AI agents. I initiated and led our engagement with GitHub, which contributed to experimental support for information-flow control in <a href="https://commandline.microsoft.com/information-flow-control-moving-toward-secure-autonomous-agents/" rel="external nofollow noopener" target="_blank">GitHub Copilot CLI</a>. Our research has also informed security mechanisms in <a href="https://learn.microsoft.com/en-us/agent-framework/agents/security" rel="external nofollow noopener" target="_blank">Microsoft Agent Framework</a> and <a href="https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/building-trust-aware-controls-for-ai-differentiated-handling-of-untrusted-conten/4562160" rel="external nofollow noopener" target="_blank">Microsoft 365 Copilot</a>.</p>
+
+<p>My research on smart-contract security has also influenced industrial security practices. MAIAN analyzed nearly one million Ethereum smart contracts and identified previously unknown vulnerabilities at scale. Security firms including <a href="https://certificate.quantstamp.com/full/skale-network.pdf" rel="external nofollow noopener" target="_blank">Quantstamp</a> and <a href="https://files.safe.de.fi/safe/files/audit/pdf/Lab_Astral_Audit_Report.pdf" rel="external nofollow noopener" target="_blank">ImmuneBytes</a> have used MAIAN in commercial security audits. The tool has also been integrated into <a href="https://github.com/smartbugs/smartbugs" rel="external nofollow noopener" target="_blank">SmartBugs</a> and is supported in <a href="https://github.com/CertiKProject/smartbugs-certik" rel="external nofollow noopener" target="_blank">CertiK’s version of the framework</a>.</p>
+
+<h5 id="academic-service-and-recognition">Academic service and recognition</h5>
+
+<p>I serve on the program committees of IEEE S&amp;P (2026, 2027), ACM CCS (2026) and IEEE SaTML (2027). Our work on statistical vulnerability localization received the Best Paper Award at AsiaCCS 2021. I have also received the Flower Summer of Reproducibility Award and the NUS Research Scholarship.</p>
+
+<p>I welcome conversations and collaborations on these research topics.</p>
 
 <h5 id="academic-history--internships"><strong>Academic History &amp; Internships</strong></h5>
 <!-- ![](/assets/img/iitk.png)
@@ -230,50 +242,50 @@ My Ph.D. research laid the groundwork for designing efficient and privacy-preser
       
       
         <tr>
-          <th scope="row">Jun 1, 2025</th>
+          <th scope="row">Dec 4, 2026</th>
           <td>
             
-              <strong>[New]</strong>  Our paper on securing AI agents with information flow control is now live on <a href="https://arxiv.org/pdf/2505.23643" rel="external nofollow noopener" target="_blank">arxiv</a>!
+              Our work on <a href="https://arxiv.org/abs/2505.23643" rel="external nofollow noopener" target="_blank">securing AI agents with information-flow control (FIDES)</a> will appear at NeurIPS 2026.
 
             
           </td>
         </tr>
       
         <tr>
-          <th scope="row">May 1, 2025</th>
+          <th scope="row">Nov 30, 2026</th>
           <td>
             
-              <strong>[New]</strong>  Our paper on desiging efficiently and theoretically sound defenses for poisoning attacks is accepted at CCS’25!
+              Our preprint <a href="https://arxiv.org/abs/2611.41839" rel="external nofollow noopener" target="_blank">Flowsh: An Information Flow-Controlled Shell for AI Agents</a> is now available. Flowsh extends information-flow control to shell execution and persistent files. In our evaluation, it reduces approval requests by 5–23× relative to sandboxing baselines while maintaining utility.
 
             
           </td>
         </tr>
       
         <tr>
-          <th scope="row">Feb 1, 2025</th>
+          <th scope="row">Oct 16, 2026</th>
           <td>
             
-              <strong>[New]</strong>  I have joined Microsoft Research in Cambridge, UK!
+              Our preprint <a href="https://arxiv.org/abs/2610.24277" rel="external nofollow noopener" target="_blank">SPIDES: Information-Flow Control for Browser Agents</a> is available on arXiv. We also release the <a href="https://github.com/microsoft/SPIDES" rel="external nofollow noopener" target="_blank">source code and MicroNet benchmark</a>.
 
             
           </td>
         </tr>
       
         <tr>
-          <th scope="row">Mar 9, 2024</th>
+          <th scope="row">Jun 16, 2026</th>
           <td>
             
-              Our paper on attacking byzantine robust aggregation protocols is published at IEEE S&amp;P’24 (see <a href="https://arxiv.org/abs/2312.14461" rel="external nofollow noopener" target="_blank">arXiv</a>).
+              Our <a href="https://commandline.microsoft.com/information-flow-control-moving-toward-secure-autonomous-agents/" rel="external nofollow noopener" target="_blank">engineering blog post</a> describes the integration of information-flow control into GitHub Copilot CLI, Microsoft Agent Framework and MCP servers.
 
             
           </td>
         </tr>
       
         <tr>
-          <th scope="row">Feb 1, 2024</th>
+          <th scope="row">2026</th>
           <td>
             
-              Please find our updated work on scalable neural network training on distributed graphs on <a href="https://arxiv.org/abs/2302.13053" rel="external nofollow noopener" target="_blank">arXiv</a>.
+              Our paper <a href="https://openreview.net/forum?id=g0aVCDY3gS" rel="external nofollow noopener" target="_blank">Optimizing Agent Planning for Security and Autonomy (PRUDENTIA)</a> appeared at ICLR 2026.
 
             
           </td>
@@ -323,7 +335,7 @@ My Ph.D. research laid the groundwork for designing efficient and privacy-preser
     
 <footer class="fixed-bottom">
   <div class="container mt-0">
-    © Copyright 2025 Aashish  Kolluri.
+    © Copyright 2026 Aashish  Kolluri.
     Powered by <a href="http://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>.
 
     

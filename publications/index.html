@@ -159,13 +159,505 @@
     <div class="publications">
 
 
-  <h2 class="year">2025</h2>
-  <ol class="bibliography"><li>
+  <h2 class="year">2026</h2>
+  <ol class="bibliography">
+<li>
 <div class="row">
   <div class="col-sm-2 abbr">
   
     
     <abbr class="badge">arXiv</abbr>
+    
+  
+  </div>
+
+  <div id="kim2026flowsh" class="col-sm-8">
+    
+      <div class="title">Flowsh: An Information Flow-Controlled Shell for AI Agents</div>
+      <div class="author">
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Juhee Kim,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Leon Trampert,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Boris Köpf,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                <em>Aashish Kolluri</em>,
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Shruti Tople,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  and Santiago Zanella-Béguelin
+                
+              
+            
+          
+        
+      </div>
+
+      <div class="periodical">
+      
+        <em>arXiv</em>
+      
+      
+        2026
+      
+      
+        "AI Security"
+      
+      </div>
+    
+
+    <div class="links">
+    
+      <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+    
+    
+    
+    
+      
+      <a href="https://arxiv.org/pdf/2611.41839" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">PDF</a>
+      
+    
+    
+    
+    
+    
+    
+    
+      <a href="https://arxiv.org/abs/2611.41839" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">Website</a>
+    
+    </div>
+
+    <!-- Hidden abstract block -->
+    
+    <div class="abstract hidden">
+      <p>The shell empowers AI agents with filesystem, network, and code execution capabilities. However, these capabilities also create significant risks of file corruption or data leakage, for example, through prompt injection attacks or goal pressure. To mitigate these risks, agents typically request approvals by humans or AI models, both of which are prone to mistakes. The alternative is static sandboxing, which either limits utility or fails to provide strong security. Information-flow control (IFC) is a promising approach to reduce approval requests while at the same time providing deterministic guarantees. For example, IFC ensures that consequential actions are not influenced by untrusted data (preventing prompt injection) or that data never flows to unauthorized readers (preventing exfiltration and oversharing), and it only blocks or triggers approval requests when this cannot be guaranteed. In this paper, we show how to extend IFC to the shell: We design Flowsh, a shell with a new dynamic runtime monitor that observes access to diverse resources, tracks IFC metadata across command execution and persistent files, and enforces policies on the effects of shell commands. Flowsh achieves this using eBPF and OverlayFS for filesystem monitoring and a man-in-the-middle proxy for network monitoring, and by maintaining an information-flow label for the context and updating it with the labels of observed inputs. We evaluate Flowsh within an IFC-enabled agent on Terminal-Bench and a curated set of realistic scenarios. Our results show that Flowsh reduces approval requests by 5-23x compared with sandboxes, while preserving utility and ensuring that approval is requested for every unsafe action.</p>
+    </div>
+    
+  </div>
+</div>
+</li>
+<li>
+<div class="row">
+  <div class="col-sm-2 abbr">
+  
+    
+    <abbr class="badge">arXiv</abbr>
+    
+  
+  </div>
+
+  <div id="zverev2026spides" class="col-sm-8">
+    
+      <div class="title">SPIDES: Information-Flow Control for Browser Agents</div>
+      <div class="author">
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Egor Zverev,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Juhee Kim,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Leon Trampert,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Boris Köpf,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                <em>Aashish Kolluri</em>,
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Shruti Tople,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  and Santiago Zanella-Béguelin
+                
+              
+            
+          
+        
+      </div>
+
+      <div class="periodical">
+      
+        <em>arXiv</em>
+      
+      
+        2026
+      
+      
+        "AI Security"
+      
+      </div>
+    
+
+    <div class="links">
+    
+      <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+    
+    
+    
+    
+      
+      <a href="https://arxiv.org/pdf/2610.24277" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">PDF</a>
+      
+    
+    
+    
+    
+      <a href="https://github.com/microsoft/SPIDES" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">Code</a>
+    
+    
+    
+    
+      <a href="https://arxiv.org/abs/2610.24277" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">Website</a>
+    
+    </div>
+
+    <!-- Hidden abstract block -->
+    
+    <div class="abstract hidden">
+      <p>Browser agents automate complex workflows by reading and acting on arbitrary page content, but this flexibility exposes them to prompt injection attacks and unintended data exfiltration. Recent work argues that LLM-driven browser agents erode traditional web security boundaries such as the Same-Origin Policy (SOP) by acting across origins with the user’s authority and no built-in isolation. We argue that restoring SOP is neither sufficient (a same-origin public sink can leak private data) nor necessary (legitimate tasks require authorized cross-origin flows) for protecting the security of users. We propose SPIDES, which instead enforces information-flow control by gating primitive browser actions such as typing, clicking and navigating on labels propagated from element-level HTML confidentiality and integrity annotations. Untrusted and confidential content is masked from the agent’s context, while policies block unauthorized flows, providing security guarantees against both prompt injection and data exfiltration that hold independently of the model driving the agent. To evaluate SPIDES and baseline defenses under a common threat model, we build MicroNet, a closed ecosystem of 28 interlinked websites with element-level ground-truth labels and paired benign/adversarial tasks. SPIDES achieves 0% attack success rate by design while retaining high task completion rate and autonomy. Our findings demonstrate that information-flow control is an effective technique to extend web security to browser agents, gaining on autonomy and utility against state-of-the-art baselines. The source code and data are openly accessible at https://github.com/microsoft/SPIDES.</p>
+    </div>
+    
+  </div>
+</div>
+</li>
+<li>
+<div class="row">
+  <div class="col-sm-2 abbr">
+  
+    
+    <abbr class="badge">ICLR</abbr>
+    
+  
+  </div>
+
+  <div id="kolluri2026prudentia" class="col-sm-8">
+    
+      <div class="title">Optimizing Agent Planning for Security and Autonomy</div>
+      <div class="author">
+        
+          
+          
+          
+          
+
+          
+            
+              
+                <em>Aashish Kolluri</em>,
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Rishi Sharma,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Manuel Costa,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Boris Köpf,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Tobias Nießen,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Mark Russinovich,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  Shruti Tople,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  and Santiago Zanella-Béguelin
+                
+              
+            
+          
+        
+      </div>
+
+      <div class="periodical">
+      
+        <em>ICLR</em>
+      
+      
+        2026
+      
+      
+        "AI Security"
+      
+      </div>
+    
+
+    <div class="links">
+    
+      <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+    
+    
+    
+    
+      
+      <a href="https://arxiv.org/pdf/2602.11416" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">PDF</a>
+      
+    
+    
+    
+    
+    
+    
+    
+      <a href="https://openreview.net/forum?id=g0aVCDY3gS" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">Website</a>
+    
+    </div>
+
+    <!-- Hidden abstract block -->
+    
+    <div class="abstract hidden">
+      <p>Indirect prompt injection attacks threaten AI agents that execute consequential actions, motivating deterministic system-level defenses. Such defenses can provably block unsafe actions by enforcing confidentiality and integrity policies, but currently appear costly: they reduce task completion rates and increase token usage compared to probabilistic defenses. We argue that existing evaluations miss a key benefit of system-level defenses: reduced reliance on human oversight. We introduce autonomy metrics to quantify this benefit: the fraction of consequential actions an agent can execute without human-in-the-loop (HITL) approval while preserving security. To increase autonomy, we design a security-aware agent that (i) introduces richer HITL interactions, and (ii) explicitly plans for both task progress and policy compliance. We implement this agent design atop an existing information-flow control defense against prompt injection and evaluate it on the AgentDojo and WASP benchmarks. Experiments show that this approach yields higher autonomy without sacrificing utility.</p>
+    </div>
+    
+  </div>
+</div>
+</li>
+<li>
+<div class="row">
+  <div class="col-sm-2 abbr">
+  
+    
+    <abbr class="badge">NeurIPS</abbr>
     
   
   </div>
@@ -312,10 +804,10 @@
 
       <div class="periodical">
       
-        <em>Arxiv</em>
+        <em>NeurIPS</em>
       
       
-        2025
+        2026
       
       
         "AI Security"
@@ -350,6 +842,132 @@
     
     <div class="abstract hidden">
       <p>As AI agents become increasingly autonomous and capable, ensuring their security against vulnerabilities such as prompt injection becomes critical. This paper explores the use of information-flowcontrol (IFC) to provide security guarantees for AI agents. We present a formal model to reasonabout the security and expressiveness of agent planners. Using this model, we characterize the class of properties enforceable by dynamic taint-tracking and construct a taxonomy of tasks to evaluate security and utility trade-offs of planner designs. Informed by this exploration, we present FIDES, a planner that tracks confidentiality and integrity labels, deterministically enforces security policies, and introduces novel primitives for selectively hiding information. Its evaluation in AgentDojo demonstrates that this approach broadens the range of tasks that can be securely accomplished. A tutorial to walk readers through the concepts introduced in the paper can be found at https://github.com/microsoft/fides.</p>
+    </div>
+    
+  </div>
+</div>
+</li>
+</ol>
+
+  <h2 class="year">2025</h2>
+  <ol class="bibliography"><li>
+<div class="row">
+  <div class="col-sm-2 abbr">
+  
+    
+    <abbr class="badge">CCS</abbr>
+    
+  
+  </div>
+
+  <div id="lee2025randeigen" class="col-sm-8">
+    
+      <div class="title">A Practical and Secure Byzantine Robust Aggregator</div>
+      <div class="author">
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  De Zhang Lee,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                <em>Aashish Kolluri</em>,
+              
+            
+          
+        
+          
+          
+          
+          
+            
+              
+                
+                
+          
+
+          
+            
+              
+                
+                  <a href="https://www.comp.nus.edu.sg/~prateeks/" target="_blank" rel="external nofollow noopener">Prateek Saxena</a>,
+                
+              
+            
+          
+        
+          
+          
+          
+          
+
+          
+            
+              
+                
+                  and Ee-Chien Chang
+                
+              
+            
+          
+        
+      </div>
+
+      <div class="periodical">
+      
+        <em>CCS</em>
+      
+      
+        2025
+      
+      
+        "Efficient &amp; Trustworthy Distributed Machine Learning"
+      
+      </div>
+    
+
+    <div class="links">
+    
+      <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+    
+    
+    
+    
+      
+      <a href="https://arxiv.org/pdf/2506.23183" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">PDF</a>
+      
+    
+    
+    
+    
+    
+    
+    
+      <a href="https://arxiv.org/abs/2506.23183" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">Website</a>
+    
+    </div>
+
+    <!-- Hidden abstract block -->
+    
+    <div class="abstract hidden">
+      <p>In machine learning security, one is often faced with the problem of removing outliers from a given set of high-dimensional vectors when computing their average. For example, many variants of data poisoning attacks produce gradient vectors during training that are outliers in the distribution of clean gradients, which bias the computed average used to derive the ML model. Filtering them out before averaging serves as a generic defense strategy. Byzantine robust aggregation is an algorithmic primitive which computes a robust average of vectors, in the presence of an εfraction of vectors which may have been arbitrarily and adaptively corrupted, such that the resulting bias in the final average is provably bounded. In this paper, we give the first robust aggregator that runs in quasi-linear time in the size of input vectors and provably has near-optimal bias bounds. Our algorithm also does not assume any knowledge of the distribution of clean vectors, nor does it require pre-computing any filtering thresholds from it. This makes it practical to use directly in standard neural network training procedures. We empirically confirm its expected runtime efficiency and its effectiveness in nullifying 10 different ML poisoning attacks.</p>
     </div>
     
   </div>
@@ -1836,7 +2454,7 @@ power of statistical analyses, when combined with suitable test-generation techn
     
 <footer class="fixed-bottom">
   <div class="container mt-0">
-    © Copyright 2025 Aashish  Kolluri.
+    © Copyright 2026 Aashish  Kolluri.
     Powered by <a href="http://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>.
 
     
